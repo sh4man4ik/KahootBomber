@@ -14,39 +14,39 @@ The website can be accessed at https://kahoot-bomber.vercel.app
 
 1. Clone the repository:
 
-```
+```bash
 git clone https://github.com/sh4man4ik/KahootBomber.git
 ```
 
 2. Go to the directory:
 
-```
+```bash
 cd KahootBomber
 ```
 
 3. Download frontend dependencies (from _KahootBomber_ directory do):
 
-```
+```bash
 cd frontend
 npm install
 ```
 
 4. Download backend dependencies (from _KahootBomber_ directory do):
 
-```
+```bash
 cd backend
 npm install
 ```
 
 5. Launch the website (from _frontend_ directory do):
 
-```
+```bash
 npm run client
 ```
 
 6. Launch the server (from _backend_ directory do):
 
-```
+```bash
 npm run server
 ```
 

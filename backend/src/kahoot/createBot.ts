@@ -55,7 +55,7 @@ async function createBot(gamePin: any, answerTypes: any, botsKey: any) {
 			} else {
 				answer = await getCorrectAnswer(currentQuizUUID, question);
 
-				if (answer == undefined && answer == null) {
+				if (answer == undefined || answer == null) {
 					answer = await getRandomAnswer(question);
 				}
 			}

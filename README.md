@@ -52,7 +52,7 @@ npm run server
 
 # Tech stack
 
-The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS**, **daisyUI**, **Node.js**, **Express**, **kahoot.js-latest**, **Vite** and **Google Fonts**.
+The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS**, **daisyUI**, **GSAP**, **Node.js**, **Express**, **kahoot.js-latest**, **Vite** and **Google Fonts**.
 
 # Facts about the website
 

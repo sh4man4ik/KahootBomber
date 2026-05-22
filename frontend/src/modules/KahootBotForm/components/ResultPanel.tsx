@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { SplitText } from 'gsap/SplitText';
+import GardientButton from '../../../shared/components/GardientButton';
 
 function ResultPanel(props: any) {
 	const container = useRef(null);
@@ -31,9 +32,9 @@ function ResultPanel(props: any) {
 
 						<p className="gsap-fieldset small-font">{getText('result.text')}</p>
 
-						<button className="btn btn-outline mt-4 small-font" onClick={props.removeData}>
+						<GardientButton className="mt-4" onClick={props.removeData}>
 							{getText('result.removeBotsButton')}
-						</button>
+						</GardientButton>
 					</fieldset>
 				</div>
 			</div>

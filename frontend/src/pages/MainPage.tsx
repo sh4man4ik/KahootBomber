@@ -1,4 +1,4 @@
-import Navbar from '../modules/Navbar';
+import Navbar from '../shared/components/Navbar';
 import Hero from '../modules/Hero';
 import KahootBotForm from '../modules/KahootBotForm';
 import FAQ from '../modules/FAQ';

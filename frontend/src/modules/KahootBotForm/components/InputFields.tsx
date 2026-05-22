@@ -4,6 +4,7 @@ import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { SplitText } from 'gsap/SplitText';
+import GardientButton from '../../../shared/components/GardientButton';
 
 function InputFields(props: any) {
 	const container = useRef(null);
@@ -83,9 +84,9 @@ function InputFields(props: any) {
 							</select>
 						</div>
 
-						<button className="btn btn-outline mt-4 small-font" onClick={props.sendData}>
+						<GardientButton className="mt-4" onClick={props.sendData}>
 							{getText('fieldset.button')}
-						</button>
+						</GardientButton>
 					</fieldset>
 				</div>
 			</div>

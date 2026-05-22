@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { SplitText } from 'gsap/SplitText';
+import GardientButton from './GardientButton';
 
 function Navbar() {
 	let handleClick = () => {
@@ -35,9 +36,10 @@ function Navbar() {
 			<div ref={container}>
 				<div className="navbar bg-base-100 border-b border-base-300 flex justify-between">
 					<a className="gsap-navbar medium-font font-bold ml-[20px]">{getText('navbar.title')}</a>
-					<button className="btn btn-outline small-font mr-[20px]" onClick={handleClick}>
+
+					<GardientButton className="mr-[20px]" onClick={handleClick}>
 						{getText('hero.button')}
-					</button>
+					</GardientButton>
 				</div>
 			</div>
 		</>

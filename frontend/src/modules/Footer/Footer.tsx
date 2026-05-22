@@ -1,5 +1,9 @@
 import getText from '../../shared/texts/texts';
 import { RiTelegram2Fill, RiDiscordFill, RiMailFill, RiGithubFill, RiHandHeartFill } from '@remixicon/react';
+import { useRef } from 'react';
+import gsap from 'gsap';
+import { useGSAP } from '@gsap/react';
+import { SplitText } from 'gsap/SplitText';
 
 function Footer() {
 	const telegramUrl = 'https://t.me/sh4man4ikk';
@@ -8,32 +12,51 @@ function Footer() {
 	const githubUrl = 'https://github.com/sh4man4ik/KahootBomber';
 	const donateUrl = 'https://revolut.me/d_ignatjev';
 
+	const container = useRef(null);
+
+	useGSAP(
+		() => {
+			let split = SplitText.create('.gsap-footer', { type: 'chars' });
+
+			gsap.from(split.chars, {
+				opacity: 0,
+				duration: 0.4,
+				ease: 'sine.inOut',
+				stagger: 0.05,
+				scrollTrigger: '.footer'
+			});
+		},
+		{ scope: container }
+	);
+
 	return (
 		<>
-			<footer className="border-t border-base-300 margin-top footer footer-horizontal footer-center p-[20px] gap-5">
-				<aside>
-					<p>{getText('footer.text')}</p>
-				</aside>
-				<nav>
-					<div className="grid grid-flow-col gap-5">
-						<a className="cursor-pointer" href={telegramUrl} target="_blank">
-							<RiTelegram2Fill size={28} />
-						</a>
-						<a className="cursor-pointer" href={discordUrl} target="_blank">
-							<RiDiscordFill size={28} />
-						</a>
-						<a className="cursor-pointer" href={gmailUrl} target="_blank">
-							<RiMailFill size={28} />
-						</a>
-						<a className="cursor-pointer" href={githubUrl} target="_blank">
-							<RiGithubFill size={28} />
-						</a>
-						<a className="cursor-pointer" href={donateUrl} target="_blank">
-							<RiHandHeartFill size={28} />
-						</a>
-					</div>
-				</nav>
-			</footer>
+			<div ref={container}>
+				<footer className="border-t border-base-300 margin-top footer footer-horizontal footer-center p-[20px] gap-5">
+					<aside>
+						<p className="gsap-footer">{getText('footer.text')}</p>
+					</aside>
+					<nav>
+						<div className="grid grid-flow-col gap-5">
+							<a className="cursor-pointer" href={telegramUrl} target="_blank">
+								<RiTelegram2Fill size={28} />
+							</a>
+							<a className="cursor-pointer" href={discordUrl} target="_blank">
+								<RiDiscordFill size={28} />
+							</a>
+							<a className="cursor-pointer" href={gmailUrl} target="_blank">
+								<RiMailFill size={28} />
+							</a>
+							<a className="cursor-pointer" href={githubUrl} target="_blank">
+								<RiGithubFill size={28} />
+							</a>
+							<a className="cursor-pointer" href={donateUrl} target="_blank">
+								<RiHandHeartFill size={28} />
+							</a>
+						</div>
+					</nav>
+				</footer>
+			</div>
 		</>
 	);
 }

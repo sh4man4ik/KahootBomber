@@ -10,6 +10,7 @@
 		"build": "vite build"
 	},
 	"dependencies": {
+		"@gsap/react": "^2.1.2",
 		"@remixicon/react": "^4.9.0",
 		"@tailwindcss/vite": "^4.2.1",
 		"react": "^19.2.0",

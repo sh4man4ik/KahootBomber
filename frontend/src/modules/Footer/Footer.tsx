@@ -1,4 +1,4 @@
-import { RiDiscordFill, RiGithubFill, RiMailFill, RiTelegram2Fill } from '@remixicon/react';
+import { RiDiscordFill, RiMailFill, RiTelegram2Fill } from '@remixicon/react';
 
 import { SplitText } from 'gsap/SplitText';
 import getText from '../../shared/texts/texts';
@@ -10,7 +10,6 @@ function Footer() {
 	const telegramUrl = 'https://t.me/sh4man4ikk';
 	const discordUrl = 'https://discord.com/users/1263492247681237012';
 	const gmailUrl = 'mailto:daniil.ignatjev@gmail.com';
-	const githubUrl = 'https://github.com/sh4man4ik/KahootBomber';
 
 	const container = useRef(null);
 
@@ -46,9 +45,6 @@ function Footer() {
 							</a>
 							<a className="cursor-pointer" href={gmailUrl} target="_blank">
 								<RiMailFill size={28} />
-							</a>
-							<a className="cursor-pointer" href={githubUrl} target="_blank">
-								<RiGithubFill size={28} />
 							</a>
 						</div>
 					</nav>

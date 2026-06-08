@@ -1,7 +1,7 @@
+import globals from 'globals';
 import js from '@eslint/js';
 import tsParser from '@typescript-eslint/parser';
 import tsPlugin from '@typescript-eslint/eslint-plugin';
-import globals from 'globals';
 
 export default [
 	js.configs.recommended,
@@ -29,8 +29,7 @@ export default [
 
 		rules: {
 			semi: ['error', 'always'],
-			'no-unused-vars': 'off',
-			'@typescript-eslint/no-unused-vars': 'off',
+			'no-unused-vars': 'warn',
 			'no-undef': 'warn',
 			'prefer-const': 'off'
 		}

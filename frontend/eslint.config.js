@@ -1,10 +1,11 @@
+import { defineConfig, globalIgnores } from 'eslint/config';
+
+import globals from 'globals';
 import js from '@eslint/js';
 import parser from '@typescript-eslint/parser';
-import tsPlugin from '@typescript-eslint/eslint-plugin';
 import reactHooks from 'eslint-plugin-react-hooks';
 import reactRefresh from 'eslint-plugin-react-refresh';
-import globals from 'globals';
-import { defineConfig, globalIgnores } from 'eslint/config';
+import tsPlugin from '@typescript-eslint/eslint-plugin';
 
 export default defineConfig([
 	globalIgnores(['dist']),
@@ -33,7 +34,7 @@ export default defineConfig([
 
 		rules: {
 			semi: ['error', 'always'],
-			'no-unused-vars': 'off',
+			'no-unused-vars': 'warn',
 			'@typescript-eslint/no-unused-vars': 'warn',
 			'no-undef': 'warn',
 			'prefer-const': 'off'

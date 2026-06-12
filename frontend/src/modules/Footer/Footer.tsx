@@ -7,7 +7,7 @@ import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 
 function Footer() {
-	const telegramUrl = 'https://t.me/sh4man4ikk';
+	const telegramUrl = 'https://t.me/marshall4ik';
 	const discordUrl = 'https://discord.com/users/1263492247681237012';
 	const gmailUrl = 'mailto:daniil.ignatjev@gmail.com';
 

@@ -50,9 +50,9 @@ npm run client
 npm run server
 ```
 
-# Tech stack
+# Tech Stack
 
-The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS**, **daisyUI**, **GSAP**, **Node.js**, **Express**, **kahoot.js-latest**, **Vite**, **Remix Icon** and **Google Fonts**.
+The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS (daisyUI)**, **Vite** **GSAP**, **Node.js**, **Express** and **kahoot.js-latest**.
 
 # Facts about the website
 

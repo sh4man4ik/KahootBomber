@@ -1,10 +1,10 @@
+import GardientButton from '../../../shared/components/GardientButton';
 import { RiInformationLine } from '@remixicon/react';
+import { SplitText } from 'gsap/SplitText';
 import getText from '../../../shared/texts/texts';
-import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
-import { SplitText } from 'gsap/SplitText';
-import GardientButton from '../../../shared/components/GardientButton';
+import { useRef } from 'react';
 
 function InputFields(props: any) {
 	const container = useRef(null);
@@ -68,7 +68,7 @@ function InputFields(props: any) {
 								</label>
 
 								<div className="tooltip pl-[5px] pt-[1px]" data-tip={getText('fieldset.tooltip')}>
-									<RiInformationLine size={16} />
+									<RiInformationLine size={16} color="rgba(214,214,214,0.6)" />
 								</div>
 							</div>
 							<select

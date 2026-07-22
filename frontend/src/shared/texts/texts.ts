@@ -27,7 +27,7 @@ const EN_TEXTS = {
 				correct: 'Only correct'
 			}
 		},
-		tooltip: "There's an issue with Kahoot, the right answers might be broken",
+		tooltip: "There's an issue with Kahoot, the correct answers might be broken",
 		button: 'SEND BOTS'
 	},
 	result: {

@@ -68,7 +68,7 @@ function InputFields(props: any) {
 								</label>
 
 								<div className="tooltip pl-[5px] pt-[1px]" data-tip={getText('fieldset.tooltip')}>
-									<RiInformationLine size={16} color="rgba(214,214,214,0.6)" />
+									<RiInformationLine size={16} color="rgba(214,214,214,0.55)" />
 								</div>
 							</div>
 							<select

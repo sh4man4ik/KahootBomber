@@ -1,10 +1,10 @@
-import { useState } from 'react';
 import InputFields from './components/InputFields';
 import ResultPanel from './components/ResultPanel';
-import sendBots from './api/sendBots';
-import removeBots from './api/removeBots';
-import getApiLink from './helpers/getApiLink';
 import generateBotsKey from './helpers/generateBotsKey';
+import getApiLink from './helpers/getApiLink';
+import removeBots from './api/removeBots';
+import sendBots from './api/sendBots';
+import { useState } from 'react';
 
 function KahootBotForm() {
 	let [gamePin, setGamePin] = useState('');
@@ -33,12 +33,13 @@ function KahootBotForm() {
 	};
 
 	let removeData = () => {
+		removeBots(url, botsKey);
+
 		setGamePin('');
 		setBotsNumber('');
 		setAnswerTypes('');
 		setIsDataSended(false);
 		setBotsKey(generateBotsKey());
-		removeBots(url, botsKey);
 	};
 
 	return (

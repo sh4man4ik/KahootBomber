@@ -76,7 +76,7 @@ CLIENT_URL="https://client.com"
 
 # Tech Stack
 
-The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS (daisyUI)**, **Vite** **GSAP**, **Node.js**, **Express** and **kahoot.js-latest**.
+The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS (daisyUI)**, **Vite**, **GSAP**, **Node.js**, **Express** and **kahoot.js-latest**.
 
 # Facts about the website
 

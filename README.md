@@ -50,6 +50,30 @@ npm run client
 npm run server
 ```
 
+# Website Hosting
+
+If you want to host the project:
+
+1. In the _frontend_ directory, create a _.env_ file:
+
+- `VITE_SERVER_URL` — Your server URL
+
+For example:
+
+```bash
+VITE_SERVER_URL="https://server.com"
+```
+
+2. In the _backend_ directory, create a _.env_ file:
+
+- `CLIENT_URL` — Your client URL
+
+For example:
+
+```bash
+CLIENT_URL="https://client.com"
+```
+
 # Tech Stack
 
 The following technologies are used to develop the website: **TypeScript**, **React**, **Tailwind CSS (daisyUI)**, **Vite** **GSAP**, **Node.js**, **Express** and **kahoot.js-latest**.

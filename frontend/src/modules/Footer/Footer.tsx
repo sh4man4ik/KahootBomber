@@ -1,4 +1,4 @@
-import { RiDiscordFill, RiGithubFill, RiMailFill, RiTelegram2Fill } from '@remixicon/react';
+import { RiDiscordFill, RiGithubFill, RiHandHeartFill, RiMailFill, RiTelegram2Fill } from '@remixicon/react';
 
 import { SplitText } from 'gsap/SplitText';
 import getText from '../../shared/texts/texts';
@@ -7,6 +7,7 @@ import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 
 function Footer() {
+	const donationUrl = 'https://buymeacoffee.com/sh4man4ik';
 	const telegramUrl = 'https://t.me/sh4man4ikk';
 	const discordUrl = 'https://discord.com/users/1263492247681237012';
 	const gmailUrl = 'mailto:daniil.ignatjev@gmail.com';
@@ -38,6 +39,9 @@ function Footer() {
 					</aside>
 					<nav>
 						<div className="grid grid-flow-col gap-5">
+							<a className="cursor-pointer" href={donationUrl} target="_blank">
+								<RiHandHeartFill size={28} />
+							</a>
 							<a className="cursor-pointer" href={githubUrl} target="_blank">
 								<RiGithubFill size={28} />
 							</a>

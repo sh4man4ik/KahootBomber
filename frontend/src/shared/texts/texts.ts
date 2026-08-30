@@ -54,7 +54,7 @@ const EN_TEXTS = {
 		}
 	},
 	footer: {
-		text: `Copyright © ${new Date().getFullYear()} - Made with love ❤️`
+		text: `Made with love ❤️`
 	}
 };
 /* Here you can add other languages */

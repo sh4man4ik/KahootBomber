@@ -1,4 +1,5 @@
-import { RiGithubFill } from '@remixicon/react';
+import { RiGithubFill, RiHandHeartFill } from '@remixicon/react';
+
 import { SplitText } from 'gsap/SplitText';
 import getText from '../../shared/texts/texts';
 import gsap from 'gsap';
@@ -7,6 +8,7 @@ import { useRef } from 'react';
 
 function Footer() {
 	const githubUrl = 'https://github.com/sh4man4ik/KahootBomber';
+	const donationUrl = 'https://donate.stripe.com/eVq5kDctRewCgfsf5l0Ba00';
 
 	const container = useRef(null);
 
@@ -35,6 +37,9 @@ function Footer() {
 
 							<a className="cursor-pointer" href={githubUrl} target="_blank">
 								<RiGithubFill size={28} />
+							</a>
+							<a className="cursor-pointer" href={donationUrl} target="_blank">
+								<RiHandHeartFill size={28} />
 							</a>
 						</div>
 					</aside>

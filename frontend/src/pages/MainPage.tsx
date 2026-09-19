@@ -1,7 +1,8 @@
 import FAQ from '../modules/FAQ';
-import Footer from '../modules/Footer';
+import Footer from '../shared/components/Footer';
 import Hero from '../modules/Hero';
 import KahootBotForm from '../modules/KahootBotForm';
+import Modal from '../shared/components/Modal';
 import Navbar from '../shared/components/Navbar';
 
 function MainPage() {
@@ -12,6 +13,7 @@ function MainPage() {
 			<KahootBotForm></KahootBotForm>
 			<FAQ></FAQ>
 			<Footer></Footer>
+			<Modal></Modal>
 		</>
 	);
 }

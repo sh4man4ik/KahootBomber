@@ -8,7 +8,7 @@ import { useRef } from 'react';
 
 function Footer() {
 	const githubUrl = 'https://github.com/sh4man4ik/KahootBomber';
-	const donationUrl = 'https://donate.stripe.com/eVq5kDctRewCgfsf5l0Ba00';
+	const donationUrl = 'https://buymeacoffee.com/sh4man4ik';
 
 	const container = useRef(null);
 

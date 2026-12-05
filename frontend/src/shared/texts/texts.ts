@@ -55,9 +55,6 @@ const EN_TEXTS = {
 	},
 	footer: {
 		text: `Made with love ❤️`
-	},
-	modal: {
-		title: 'Support the developer ❤️'
 	}
 };
 /* Here you can add other languages */
